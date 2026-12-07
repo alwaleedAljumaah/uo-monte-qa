@@ -80,3 +80,10 @@ python3 benchmarks/compare_candidates.py /tmp/out/v34 /tmp/out/candidate
 I planned the testing strategy, assigned each task, reviewed every result and approved every commit. The code and
 analyses were written with Claude (Anthropic) as an AI coding assistant, and each commit credits it as co-author.
 The bot itself was written by my teammate with Codex; ChatGPT coordinated tasks between the agents.
+
+## Project history
+
+The QA work was done in November 2026, during the hackathon (submission deadline November 21). During the event I
+sent each deliverable to my teammate as an emailed progress report instead of committing it. In December 2026 I
+published the same work here as a commit series, one commit per task, and offered the same commits to the team
+repository as a pull request. Commit dates show when the work was published, not when it was done.
